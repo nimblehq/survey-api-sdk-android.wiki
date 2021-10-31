@@ -5,6 +5,6 @@ The Survey API SDK Android is a library developed by and for Nimble catering to 
 
 The library supports both JSON and JSON API parsing.
 
-### Document
+## Document
 
 The API documentation in detail can be found on the publicly accessible [Nimble Survey Web](https://github.com/nimblehq/nimble-survey-web/wiki)
