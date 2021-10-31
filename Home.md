@@ -8,3 +8,5 @@ The library supports both JSON and JSON API parsing.
 ## Document
 
 The API documentation in detail can be found on the publicly accessible [Nimble Survey Web](https://github.com/nimblehq/nimble-survey-web/wiki)
+
+Browse the Wiki for further instructions on how to use the SDK library.
