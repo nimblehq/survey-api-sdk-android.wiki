@@ -1,1 +1,2 @@
-This is page 2
+- We recommend using the latest release of Android Studio, which is a stable version. You can find it [here](https://developer.android.com/studio).
+- Use Gradle JDK version 11+ to build the library (Android studio -> Setting -> Preferences | Build, Execution, Deployment -> Build Tool -> Gradle)
