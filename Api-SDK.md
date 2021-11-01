@@ -12,4 +12,4 @@
 ## Response
 - The response is returned in a call back function in the `foreground`, containing the result of the request.
 - Data of the result is mapped corresponding to the model that can be consumed outside.
-- Browsing[this](https://documenter.getpostman.com/view/11835486/T1LJjTqj#2dd12ea2-3ecb-46d5-a48b-64256346e4e1) to get detail of the response.
+- Browsing [this](https://documenter.getpostman.com/view/11835486/T1LJjTqj#2dd12ea2-3ecb-46d5-a48b-64256346e4e1) to get detail of the response.
