@@ -5,5 +5,5 @@
 
 ## Architecture
 
-- [[Authentication Flow]]
-- [[Administration]]
+- [[Api SDK]]
+- [[Sample App]]
