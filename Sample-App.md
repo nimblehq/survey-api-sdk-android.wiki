@@ -1,10 +1,16 @@
 ## Network
 
-- Use `Retrofit` api service provided by SDK
+- Use `Retrofit` api service provided by SDK.
 
 ## Structure
 
-- Use simple MVVM template, which is generated from Android Studio by default
+- Use a simple MVVM template, which is generated from Android Studio by default.
+
+## UI
+
+- Login View with single Button
+- Survey List with a simple list of text
+- Survey detail with simple description text
 
 ## Request
 
