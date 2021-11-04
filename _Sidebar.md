@@ -7,3 +7,7 @@
 
 - [[Api SDK]]
 - [[Sample App]]
+
+## Release
+
+- [[Jitpack]]
